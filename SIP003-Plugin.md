@@ -2,10 +2,12 @@
 Up from version 1.8.0.
 
 ## Embed plugins
-[simple-obfs](https://github.com/shadowsocks/simple-obfs)
-[kcptun](https://github.com/chenkai2/kcptun)
-[v2ray-plugin](https://github.com/shadowsocks/v2ray-plugin)
+ - [simple-obfs](https://github.com/shadowsocks/simple-obfs)
+ - [kcptun](https://github.com/chenkai2/kcptun)
+ - [v2ray-plugin](https://github.com/shadowsocks/v2ray-plugin)
+
 The Plugin `field` should be given `simple-obfs`, `kcptun` or `v2ray-plugin`.
+
 Please reference the home page of the plugins for how to configure `Plugin Opts`.
 
 ## How to add custom plugins
